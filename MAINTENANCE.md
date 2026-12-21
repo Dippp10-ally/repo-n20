@@ -6,4 +6,4 @@ Add usage examples to documentation
 
 ## Updated
 
-2026-12-20 10:30:22 UTC
+2026-12-21 12:28:02 UTC
